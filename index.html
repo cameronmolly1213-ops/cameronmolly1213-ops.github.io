@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clark's Yard Cleanup</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f7f2;
+    color: #333;
+}
+
+header {
+    background: #2d6a4f;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.1rem;
+}
+
+.button {
+    display: inline-block;
+    background: white;
+    color: #2d6a4f;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.services {
+    display: grid;
+    gap: 15px;
+}
+
+.service-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,.1);
+}
+
+.gallery {
+    display: grid;
+    gap: 10px;
+}
+
+.photo-placeholder {
+    background: #ddd;
+    height: 180px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #2d6a4f;
+    color: white;
+}
+
+@media (min-width: 700px) {
+    .services {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Clark's Yard Cleanup</h1>
+    <p>Reliable Yard Cleanup Services</p>
+    <a href="#contact" class="button">Get a Free Estimate</a>
+</header>
+
+<section>
+    <h2>Services</h2>
+    <div class="services">
+        <div class="service-box">🍂 Leaf Raking</div>
+        <div class="service-box">🌱 Weed Pulling</div>
+        <div class="service-box">🪵 Stick & Branch Removal</div>
+        <div class="service-box">🏡 General Yard Cleanup</div>
+    </div>
+</section>
+
+<section>
+    <h2>Before & After Photos</h2>
+    <p>Add photos of your work here.</p>
+
+    <div class="gallery">
+        <div class="photo-placeholder">Before</div>
+        <div class="photo-placeholder">After</div>
+        <div class="photo-placeholder">More Photos</div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact</h2>
+    <p>Need help cleaning up your yard?</p>
+
+    <p><strong>Phone:</strong> (Your Phone Number)</p>
+    <p><strong>Email:</strong> your@email.com</p>
+
+    <p>
+        Message me for a free estimate and I'll get back to you as soon as possible.
+    </p>
+</section>
+
+<footer>
+    © 2026 Clark's Yard Cleanup
+</footer>
+
+</body>
+</html>
